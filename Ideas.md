@@ -1,0 +1,1 @@
+List of ideas and concepts to brainstorm:
